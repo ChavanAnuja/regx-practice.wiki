@@ -1,11 +1,11 @@
 Regular Expression# 
 
-## 1.password
+## 1.Password
    
 rx:[\w\s@-]+
 ex:Anuja@2003
 
-## 2.date
+## 2.Date
 
 rx:\d{4}/\d{2}/\d{2}
 ex:2003/12/06
@@ -21,12 +21,12 @@ ex:at.mahagoan,post.kshtremahuli,tel/dist.satara.
  rx:[0-9]{10}
  ex:5667890206
 
-## 5.work phone
+## 5.Work phone
 
  rx:\+?[0-9]{10,12}
  ex:+123456789012
 
-## 6.email
+## 6.Email Id
 
  rx:[\w@.]{10,50}
  ex:anuja@2003gmail.com
